@@ -1,0 +1,90 @@
+SHOPNOW - AUDITORÍA DE ARQUITECTURA CLOUD
+
+Usuarios
+    │
+    ▼
+Aplicación Web ShopNow
+    │
+    ▼
+Backend API
+    │
+    ▼
+Variables de Entorno (.env)
+    │
+    ▼
+Roles y Políticas IAM
+    │
+    ▼
+Security Groups
+    │
+    ▼
+TCP/IP + TLS
+    │
+    ▼
+Amazon RDS MySQL
+
+
+========================================
+GLOSARIO TÉCNICO INTEGRADO
+========================================
+
+AWS:
+Plataforma Cloud que proporciona servicios de
+infraestructura, almacenamiento, bases de datos,
+seguridad y redes bajo demanda.
+
+IAM (Identity and Access Management):
+Servicio encargado de gestionar identidades,
+roles y permisos dentro de AWS.
+
+RDS (Relational Database Service):
+Servicio administrado que facilita la creación,
+administración y escalabilidad de bases de datos
+relacionales.
+
+TLS (Transport Layer Security):
+Protocolo encargado de proteger los datos
+durante su transmisión por la red.
+
+Principio de menor privilegio:
+Cada usuario o servicio debe poseer únicamente
+los permisos necesarios para realizar su función.
+
+
+========================================
+OBJETIVO DE LA AUDITORÍA
+========================================
+
+========================================
+ALCANCE DE LA AUDITORÍA
+========================================
+
+La presente auditoría no se limita al análisis
+de Amazon RDS como servicio aislado.
+
+Se evaluará la interacción entre:
+
+• Desarrollo de software.
+• Gestión de identidades y permisos (IAM).
+• Seguridad de red.
+• Protocolos de comunicación.
+• Protección de datos en tránsito.
+• Almacenamiento de información en la nube.
+
+Esto permitirá identificar riesgos que podrían
+pasar desapercibidos al analizar únicamente la
+base de datos.
+
+Metodología:
+
+La auditoría se desarrolló analizando la interacción
+entre desarrollo de software, gestión de identidades,
+seguridad de red, protocolos de comunicación y
+almacenamiento de datos en la nube.
+
+Identificar posibles vulnerabilidades en la
+arquitectura de ShopNow y evaluar cómo la
+implementación del principio de menor privilegio,
+las políticas IAM y los mecanismos de seguridad
+influyen en la protección de la información y en
+los costos operativos del sistema.
